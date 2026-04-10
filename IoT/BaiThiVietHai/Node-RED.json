@@ -1,0 +1,1616 @@
+[
+    {
+        "id": "b47002f301bcc395",
+        "type": "tab",
+        "label": "Viet Hai Dashboard Menu Premium",
+        "disabled": false,
+        "info": "Dashboard menu smart home premium with PIR table and email"
+    },
+    {
+        "id": "933614d9b3c491d3",
+        "type": "tls-config",
+        "name": "TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": true,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "17450804721af80c",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "038f0834d7274c11aa3c080363ef4f76.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "933614d9b3c491d3",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ui-group-vh",
+        "type": "ui_group",
+        "name": "Smart Home",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "a8ddabb037288ce3",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "tls_vh",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "ui_group_status_vh",
+        "type": "ui_group",
+        "name": "Chỉ số cảm biến",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": 12,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_control_vh",
+        "type": "ui_group",
+        "name": "Điều khiển thiết bị",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "mqtt_broker_vh",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Cloud",
+        "broker": "038f0834d7274c11aa3c080363ef4f76.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_vh",
+        "clientid": "NodeRED_VietHai_Dashboard",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b4feb597b3355010",
+        "type": "ui_group",
+        "name": "Tổng quan hệ thống",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "a75b5d96d19acd0c",
+        "type": "ui_group",
+        "name": "Giám sát PIR & Email",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "tls_hai_ui",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "ui_group_header_hai",
+        "type": "ui_group",
+        "name": "Tong quan he thong",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_sensor_hai",
+        "type": "ui_group",
+        "name": "Chi so cam bien",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_control_hai",
+        "type": "ui_group",
+        "name": "Dieu khien thiet bi",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "mqtt_broker_hai_ui",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Cloud",
+        "broker": "038f0834d7274c11aa3c080363ef4f76.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_hai_ui",
+        "clientid": "NodeRED_VietHai_UI",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "23771aa94bb316bf",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "10.179.229.33",
+        "port": "1883",
+        "clientid": "NodeRED-Irrigation",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "sessionExpiry": ""
+    },
+    {
+        "id": "f9d19b90f3fba9ce",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "10.179.229.33",
+        "port": "1883",
+        "clientid": "NodeRED-TTNGreen",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "8066b1c1473459ac",
+        "type": "ui_group",
+        "name": "Cam Bien Moi Truong",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "5727067fc70bbb96",
+        "type": "ui_group",
+        "name": "Dieu Khien",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "f50b0a41b9330ec4",
+        "type": "ui_group",
+        "name": "Canh Bao",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "tls_vh_v2",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "mqtt_broker_vh_v2",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Cloud",
+        "broker": "038f0834d7274c11aa3c080363ef4f76.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_vh_v2",
+        "clientid": "NodeRED_VietHai_Dashboard_V2",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ui_group_header_v2",
+        "type": "ui_group",
+        "name": "Tổng quan hệ thống",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "24",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_control_v2",
+        "type": "ui_group",
+        "name": "Điều khiển thiết bị",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": "panel-control"
+    },
+    {
+        "id": "ui_group_sensor_v2",
+        "type": "ui_group",
+        "name": "Chỉ số cảm biến",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": "panel-sensor"
+    },
+    {
+        "id": "ui_group_pir_v2",
+        "type": "ui_group",
+        "name": "Giám sát PIR & Email",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "24",
+        "collapse": false,
+        "className": "panel-pir hidden-panel"
+    },
+    {
+        "id": "38fbbbbbe28fc685",
+        "type": "ui_group",
+        "name": "Giam sat PIR va Email",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "tls_vh_v3",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "ui_tab_vh_v3",
+        "type": "ui_tab",
+        "name": "Smart Home Menu",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "mqtt_broker_vh_v3",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Cloud",
+        "broker": "038f0834d7274c11aa3c080363ef4f76.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_vh_v3",
+        "clientid": "NodeRED_VietHai_Dashboard_V3",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ui_group_header_v3",
+        "type": "ui_group",
+        "name": "Tổng quan hệ thống",
+        "tab": "ui_tab_vh_v3",
+        "order": 1,
+        "disp": true,
+        "width": "24",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_control_v3",
+        "type": "ui_group",
+        "name": "Điều khiển thiết bị",
+        "tab": "ui_tab_vh_v3",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": "panel-control"
+    },
+    {
+        "id": "ui_group_sensor_v3",
+        "type": "ui_group",
+        "name": "Chỉ số cảm biến",
+        "tab": "ui_tab_vh_v3",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": "panel-sensor"
+    },
+    {
+        "id": "ui_group_pir_v3",
+        "type": "ui_group",
+        "name": "Giám sát PIR & Email",
+        "tab": "ui_tab_vh_v3",
+        "order": 4,
+        "disp": true,
+        "width": "24",
+        "collapse": false,
+        "className": "panel-pir hidden-panel"
+    },
+    {
+        "id": "94dcc63676225fdd",
+        "type": "ui_spacer",
+        "z": "b47002f301bcc395",
+        "name": "spacer",
+        "group": "ui_group_sensor_v3",
+        "order": 2,
+        "width": 12,
+        "height": 1
+    },
+    {
+        "id": "82cd64217d5f19ec",
+        "type": "mqtt in",
+        "z": "b47002f301bcc395",
+        "name": "MQTT Telemetry",
+        "topic": "home/sensors",
+        "qos": "0",
+        "datatype": "utf8",
+        "broker": "mqtt_broker_vh_v3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 550,
+        "y": 600,
+        "wires": [
+            [
+                "3b65cd3dd70aef38",
+                "577bfd82d33a4307"
+            ]
+        ]
+    },
+    {
+        "id": "3b65cd3dd70aef38",
+        "type": "json",
+        "z": "b47002f301bcc395",
+        "name": "Parse JSON",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 730,
+        "y": 600,
+        "wires": [
+            [
+                "937fdfa546be4446",
+                "9bd20daf4dc3571c",
+                "61f4a0a892611e59",
+                "22c55fd73a357655"
+            ]
+        ]
+    },
+    {
+        "id": "937fdfa546be4446",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Tách dữ liệu hiển thị + sync switch",
+        "func": "var d = msg.payload || {};\nvar devices = d.device || [];\nvar pir = d.pir || [];\nfunction out(payload, topic) { return { payload: payload, topic: topic || \"\" }; }\nreturn [\n  out((d.temperature !== undefined ? d.temperature : '--'), 'temperature'),\n  out((d.humidity !== undefined ? d.humidity : '--'), 'humidity'),\n  out(d.gas == 1 ? 'NGUY HIỂM' : 'BÌNH THƯỜNG', 'gasText'),\n  out(d.gas == 1 ? 'Phát hiện khí gas bất thường' : 'Môi trường khí gas ổn định', 'gasDesc'),\n  out(devices[4] == 1 ? 'MỞ' : 'ĐÓNG', 'doorText'),\n  out(devices[0] == 1, 'switch0'),\n  out(devices[1] == 1, 'switch1'),\n  out(devices[2] == 1, 'switch2'),\n  out(devices[3] == 1, 'switch3'),\n  out(devices[4] == 1, 'switch4'),\n  out(pir[0] == 1 ? 'Có chuyển động' : 'An toàn', 'pir1'),\n  out(pir[1] == 1 ? 'Có chuyển động' : 'An toàn', 'pir2'),\n  out(pir[2] == 1 ? 'Có chuyển động' : 'An toàn', 'pir3'),\n  out(pir[3] == 1 ? 'Có chuyển động' : 'An toàn', 'pir4'),\n  out({\n    temperature: (d.temperature !== undefined ? d.temperature : '--'),\n    humidity: (d.humidity !== undefined ? d.humidity : '--'),\n    gasText: d.gas == 1 ? 'NGUY HIỂM' : 'BÌNH THƯỜNG',\n    gasAlert: d.gas == 1,\n    doorText: devices[4] == 1 ? 'MỞ' : 'ĐÓNG',\n    doorOpen: devices[4] == 1,\n    online: true,\n    devices: { nhaTam: devices[0] == 1, veSinh: devices[1] == 1, nhaKhach: devices[2] == 1, nhaBep: devices[3] == 1 },\n    pir: [pir[0] == 1, pir[1] == 1, pir[2] == 1, pir[3] == 1],\n    updatedAt: new Date().toLocaleTimeString('vi-VN')\n  }, 'summary')\n];",
+        "outputs": 15,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1040,
+        "y": 600,
+        "wires": [
+            [
+                "7497be4dcf145b92"
+            ],
+            [
+                "6114543fa24a946e"
+            ],
+            [
+                "648751d76ebcaaa1"
+            ],
+            [
+                "113fff22d575c614"
+            ],
+            [
+                "a8ea463200b9fd4f"
+            ],
+            [
+                "ec0ea1e2c01f955e"
+            ],
+            [
+                "568108463e9cd51e"
+            ],
+            [
+                "3781fe59622975e6"
+            ],
+            [
+                "462704d9d43a14e9"
+            ],
+            [
+                "c93ddde530f44564"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+                "d326a6904a6e44dd"
+            ]
+        ]
+    },
+    {
+        "id": "06ba4c03ac5521a6",
+        "type": "ui_template",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_header_v3",
+        "name": "Header + menu + CSS",
+        "order": 1,
+        "width": 24,
+        "height": 7,
+        "format": "<style>\nbody, .nr-dashboard-theme, .nr-dashboard-theme md-content {\n  background:\n    radial-gradient(circle at top left, rgba(59,130,246,0.18), transparent 28%),\n    radial-gradient(circle at bottom right, rgba(14,165,233,0.14), transparent 26%),\n    linear-gradient(135deg, #eaf2ff 0%, #edf4ff 30%, #f8fbff 100%) !important;\n  font-family: Inter, 'Segoe UI', Roboto, sans-serif !important;\n  color: #0f172a !important;\n}\nmd-toolbar {\n  background: rgba(255,255,255,0.82) !important;\n  backdrop-filter: blur(18px) saturate(160%) !important;\n  box-shadow: 0 12px 40px rgba(15,23,42,.08) !important;\n  border-bottom: 1px solid rgba(255,255,255,.55) !important;\n}\nmd-toolbar .md-toolbar-tools { font-weight: 800 !important; letter-spacing: .2px; }\n.nr-dashboard-cardcontainer, md-card {\n  border-radius: 28px !important;\n  background: linear-gradient(145deg, rgba(255,255,255,.86), rgba(255,255,255,.68)) !important;\n  backdrop-filter: blur(18px) !important;\n  border: 1px solid rgba(255,255,255,.72) !important;\n  box-shadow: 0 22px 60px rgba(37,99,235,.09), 0 10px 24px rgba(15,23,42,.06) !important;\n  overflow: visible !important;\n}\n.nr-dashboard-cardtitle, .nr-dashboard-theme .nr-dashboard-cardtitle {\n  font-size: 15px !important; font-weight: 900 !important; letter-spacing: .7px;\n  color: #2563eb !important; text-transform: uppercase;\n  border-bottom: 1px dashed rgba(148,163,184,.35); padding-bottom: 10px; margin-bottom: 12px !important;\n}\n.nr-dashboard-template { background: transparent !important; box-shadow: none !important; border: none !important; }\n.nr-dashboard-switch md-switch .md-bar { background-color: rgba(148,163,184,.38) !important; }\n.nr-dashboard-switch md-switch.md-checked .md-bar { background: linear-gradient(90deg,#38bdf8,#2563eb) !important; opacity:1 !important; }\n.nr-dashboard-switch md-switch .md-thumb { background:#fff !important; box-shadow:0 8px 18px rgba(15,23,42,.16) !important; }\n.menu-shell{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start;}\n.hero-card,.side-card{position:relative;overflow:hidden;border-radius:28px;padding:22px;background:linear-gradient(145deg, rgba(255,255,255,.84), rgba(255,255,255,.62));border:1px solid rgba(255,255,255,.78);box-shadow:0 25px 60px rgba(37,99,235,.08), inset 0 1px 0 rgba(255,255,255,.85);}\n.hero-card:before,.side-card:before{content:'';position:absolute;inset:0;background:linear-gradient(135deg, rgba(59,130,246,.08), rgba(255,255,255,0) 45%, rgba(14,165,233,.1));pointer-events:none;}\n.brand-title{font-size:34px;font-weight:900;letter-spacing:-.8px;margin:8px 0 8px;}\n.brand-title span{background: linear-gradient(135deg,#2563eb,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}\n.online-dot{width:12px;height:12px;border-radius:999px;background:#10b981;box-shadow:0 0 0 0 rgba(16,185,129,.5);animation:pulse 2s infinite;display:inline-block;}\n@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.42)}70%{box-shadow:0 0 0 14px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}\n.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}\n.soft-badge{padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.62);box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 10px 20px rgba(15,23,42,.04);font-size:12px;font-weight:800;color:#1d4ed8;text-transform:uppercase;letter-spacing:.6px}\n.menu-btn{display:flex;align-items:center;gap:12px;width:100%;margin:10px 0;padding:16px 16px;border:none;border-radius:18px;background:linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,255,255,.65));color:#0f172a;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 12px 22px rgba(15,23,42,.06);transition:.25s ease}\n.menu-btn:hover{transform:translateY(-2px) scale(1.01);box-shadow:0 18px 30px rgba(37,99,235,.14)}\n.menu-btn.active{background:linear-gradient(135deg,#2563eb,#0ea5e9);color:#fff;box-shadow:0 20px 34px rgba(37,99,235,.34)}\n.menu-btn .emoji{font-size:18px;width:24px;text-align:center}\n.menu-note{font-size:12px;color:#64748b;margin-top:14px;line-height:1.6}\n.panel-control,.panel-sensor,.panel-pir{transition:all .3s ease}\n.hidden-panel{display:none !important}\n.pir-alert-good,.pir-alert-bad{padding:16px 18px;border-radius:20px;font-size:16px;font-weight:800;border:1px solid rgba(255,255,255,.75);box-shadow:0 15px 30px rgba(15,23,42,.07)}\n.pir-alert-good{background:linear-gradient(135deg,#ecfdf5,#f0fdf4);color:#166534}\n.pir-alert-bad{background:linear-gradient(135deg,#fff1f2,#fef2f2);color:#b91c1c}\n@media (max-width: 1100px){.menu-shell{grid-template-columns:1fr}.side-card{order:-1}}\n</style>\n<div class=\"menu-shell\">\n  <div class=\"hero-card\">\n    <div style=\"display:flex;align-items:center;gap:10px;margin-bottom:10px;\">\n      <span class=\"online-dot\"></span>\n      <span style=\"font-size:12px;font-weight:900;letter-spacing:1px;color:#10b981;text-transform:uppercase;\">Hệ thống trực tuyến</span>\n    </div>\n    <div class=\"brand-title\">Smart Home <span>Infinity</span></div>\n    <div style=\"font-size:14px;color:#64748b;font-weight:600;max-width:760px;line-height:1.7;\">\n      Tổng quan hệ thống là màn hình chính. Menu bên trái cho phép chuyển nhanh sang điều khiển thiết bị, xem chỉ số cảm biến hoặc khu vực giám sát PIR & Email.\n    </div>\n    <div class=\"badge-row\">\n      <div class=\"soft-badge\">MQTT Secure</div>\n      <div class=\"soft-badge\">ESP32</div>\n      <div class=\"soft-badge\">Node-RED Dashboard</div>\n      <div class=\"soft-badge\">Real-time Telemetry</div>\n    </div>\n  </div>\n  <div class=\"side-card\">\n    <div style=\"font-size:12px;font-weight:900;letter-spacing:1px;color:#94a3b8;text-transform:uppercase;margin-bottom:12px;\">Menu điều hướng</div>\n    <button class=\"menu-btn active\" onclick=\"showPanelVH('overview', this)\"><span class=\"emoji\">🏠</span><span>Tổng quan hệ thống</span></button>\n    <button class=\"menu-btn\" onclick=\"showPanelVH('control', this)\"><span class=\"emoji\">🎛️</span><span>Điều khiển thiết bị</span></button>\n    <button class=\"menu-btn\" onclick=\"showPanelVH('sensor', this)\"><span class=\"emoji\">📈</span><span>Chỉ số cảm biến</span></button>\n    <button class=\"menu-btn\" onclick=\"showPanelVH('pir', this)\"><span class=\"emoji\">🛡️</span><span>Giám sát PIR & Email</span></button>\n    <div class=\"menu-note\">Mặc định mở ở chế độ tổng quan. Khi bấm menu, các khối nội dung tương ứng sẽ hiện ra ngay trong cùng một giao diện.</div>\n  </div>\n</div>\n<script>\n(function(scope){\n  window.showPanelVH = function(panel, btn){\n    var controls = document.querySelectorAll('.panel-control');\n    var sensors = document.querySelectorAll('.panel-sensor');\n    var pirs = document.querySelectorAll('.panel-pir');\n    var buttons = document.querySelectorAll('.menu-btn');\n    buttons.forEach(function(b){ b.classList.remove('active'); });\n    if(btn) btn.classList.add('active');\n    function hide(list){ list.forEach(function(el){ el.classList.add('hidden-panel'); }); }\n    function show(list){ list.forEach(function(el){ el.classList.remove('hidden-panel'); }); }\n    hide(controls); hide(sensors); hide(pirs);\n    if(panel === 'overview'){ show(controls); show(sensors); }\n    if(panel === 'control'){ show(controls); }\n    if(panel === 'sensor'){ show(sensors); }\n    if(panel === 'pir'){ show(pirs); }\n    setTimeout(function(){ window.dispatchEvent(new Event('resize')); }, 150);\n  };\n  setTimeout(function(){ window.showPanelVH('overview', document.querySelector('.menu-btn.active')); }, 250);\n})(scope);\n</script>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 580,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d326a6904a6e44dd",
+        "type": "ui_template",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_sensor_v3",
+        "name": "Tổng quan realtime",
+        "order": 1,
+        "width": 12,
+        "height": 5,
+        "format": "<div style=\"padding:8px 2px 2px;\">\n  <div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;\">\n    <div style=\"padding:18px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.7));box-shadow:0 14px 30px rgba(15,23,42,.08);border:1px solid rgba(255,255,255,.82)\"><div style=\"font-size:12px;font-weight:900;letter-spacing:.8px;color:#94a3b8;text-transform:uppercase;\">Nhiệt độ</div><div style=\"font-size:34px;font-weight:900;color:#0f172a;margin-top:10px;\">🌡️ {{msg.payload.temperature}}<span style=\"font-size:16px;color:#64748b\">°C</span></div><div style=\"margin-top:8px;color:#64748b;font-size:13px;\">Cập nhật lúc {{msg.payload.updatedAt}}</div></div>\n    <div style=\"padding:18px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.7));box-shadow:0 14px 30px rgba(15,23,42,.08);border:1px solid rgba(255,255,255,.82)\"><div style=\"font-size:12px;font-weight:900;letter-spacing:.8px;color:#94a3b8;text-transform:uppercase;\">Độ ẩm</div><div style=\"font-size:34px;font-weight:900;color:#0f172a;margin-top:10px;\">💧 {{msg.payload.humidity}}<span style=\"font-size:16px;color:#64748b\">%</span></div><div style=\"margin-top:8px;color:#64748b;font-size:13px;\">Dữ liệu thời gian thực</div></div>\n    <div style=\"padding:18px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.7));box-shadow:0 14px 30px rgba(15,23,42,.08);border:1px solid rgba(255,255,255,.82)\"><div style=\"font-size:12px;font-weight:900;letter-spacing:.8px;color:#94a3b8;text-transform:uppercase;\">Khí gas</div><div style=\"font-size:28px;font-weight:900;color:{{msg.payload.gasAlert ? '#dc2626' : '#0f172a'}};margin-top:10px;\">⛽ {{msg.payload.gasText}}</div><div style=\"margin-top:8px;color:#64748b;font-size:13px;\">{{msg.payload.gasAlert ? 'Cần kiểm tra ngay' : 'Môi trường ổn định'}}</div></div>\n    <div style=\"padding:18px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.7));box-shadow:0 14px 30px rgba(15,23,42,.08);border:1px solid rgba(255,255,255,.82)\"><div style=\"font-size:12px;font-weight:900;letter-spacing:.8px;color:#94a3b8;text-transform:uppercase;\">Trạng thái cửa</div><div style=\"font-size:28px;font-weight:900;color:{{msg.payload.doorOpen ? '#2563eb' : '#0f172a'}};margin-top:10px;\">🚪 {{msg.payload.doorText}}</div><div style=\"margin-top:8px;color:#64748b;font-size:13px;\">{{msg.payload.doorOpen ? 'Cổng đang mở' : 'Cổng đang đóng'}}</div></div>\n  </div>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "panel-sensor",
+        "x": 1370,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7497be4dcf145b92",
+        "type": "ui_text",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_sensor_v3",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "name": "Nhiệt độ",
+        "label": "Nhiệt độ",
+        "format": "<div style=\"padding:16px;border-radius:18px;background:linear-gradient(135deg,#ffffff,#f8fbff);border:1px solid rgba(226,232,240,.9);box-shadow:0 12px 24px rgba(15,23,42,.05);display:flex;justify-content:space-between;align-items:center;\"><div style=\"font-size:13px;font-weight:800;color:#64748b;\">Nhiệt độ</div><div style=\"font-size:18px;font-weight:900;color:#0f172a;\">🌡️ {{msg.payload}}°C</div></div>",
+        "layout": "row-spread",
+        "className": "panel-sensor",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1340,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "6114543fa24a946e",
+        "type": "ui_text",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_sensor_v3",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "name": "Độ ẩm",
+        "label": "Độ ẩm",
+        "format": "<div style=\"padding:16px;border-radius:18px;background:linear-gradient(135deg,#ffffff,#f8fbff);border:1px solid rgba(226,232,240,.9);box-shadow:0 12px 24px rgba(15,23,42,.05);display:flex;justify-content:space-between;align-items:center;\"><div style=\"font-size:13px;font-weight:800;color:#64748b;\">Độ ẩm</div><div style=\"font-size:18px;font-weight:900;color:#0f172a;\">💧 {{msg.payload}}%</div></div>",
+        "layout": "row-spread",
+        "className": "panel-sensor",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1330,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "648751d76ebcaaa1",
+        "type": "ui_text",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_sensor_v3",
+        "order": 5,
+        "width": 12,
+        "height": 1,
+        "name": "Khí gas",
+        "label": "Khí gas",
+        "format": "<div style=\"padding:16px;border-radius:18px;background:linear-gradient(135deg,#ffffff,#f8fbff);border:1px solid rgba(226,232,240,.9);box-shadow:0 12px 24px rgba(15,23,42,.05);display:flex;justify-content:space-between;align-items:center;\"><div style=\"font-size:13px;font-weight:800;color:#64748b;\">Khí gas</div><div style=\"font-size:18px;font-weight:900;color:#0f172a;\">⛽ {{msg.payload}}</div></div>",
+        "layout": "row-spread",
+        "className": "panel-sensor",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1340,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "113fff22d575c614",
+        "type": "ui_text",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_sensor_v3",
+        "order": 6,
+        "width": 12,
+        "height": 1,
+        "name": "Mô tả gas",
+        "label": "Cảnh báo gas",
+        "format": "<div style=\"padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.85);border:1px solid rgba(226,232,240,.9);font-weight:700;color:#334155;\">{{msg.payload}}</div>",
+        "layout": "row-spread",
+        "className": "panel-sensor",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1340,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "a8ea463200b9fd4f",
+        "type": "ui_text",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_sensor_v3",
+        "order": 7,
+        "width": 12,
+        "height": 1,
+        "name": "Trạng thái cửa",
+        "label": "Trạng thái cửa",
+        "format": "<div style=\"padding:16px;border-radius:18px;background:linear-gradient(135deg,#ffffff,#f8fbff);border:1px solid rgba(226,232,240,.9);box-shadow:0 12px 24px rgba(15,23,42,.05);display:flex;justify-content:space-between;align-items:center;\"><div style=\"font-size:13px;font-weight:800;color:#64748b;\">Trạng thái cửa</div><div style=\"font-size:18px;font-weight:900;color:#0f172a;\">🚪 {{msg.payload}}</div></div>",
+        "layout": "row-spread",
+        "className": "panel-sensor",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1360,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "ec0ea1e2c01f955e",
+        "type": "ui_switch",
+        "z": "b47002f301bcc395",
+        "name": "Đèn nhà tắm",
+        "label": "Đèn nhà tắm",
+        "tooltip": "",
+        "group": "ui_group_control_v3",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "#2563eb",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "#94a3b8",
+        "animate": true,
+        "className": "panel-control",
+        "x": 1350,
+        "y": 500,
+        "wires": [
+            [
+                "45482135f0f87127"
+            ]
+        ]
+    },
+    {
+        "id": "45482135f0f87127",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Control Đèn nhà tắm",
+        "func": "msg.topic = 'home/control';\nmsg.payload = JSON.stringify({ device: 0, state: msg.payload ? 1 : 0 });\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1580,
+        "y": 500,
+        "wires": [
+            [
+                "647eb6849ee64f82",
+                "d7dded4953a5b562"
+            ]
+        ]
+    },
+    {
+        "id": "568108463e9cd51e",
+        "type": "ui_switch",
+        "z": "b47002f301bcc395",
+        "name": "Đèn vệ sinh",
+        "label": "Đèn vệ sinh",
+        "tooltip": "",
+        "group": "ui_group_control_v3",
+        "order": 2,
+        "width": 12,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "#2563eb",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "#94a3b8",
+        "animate": true,
+        "className": "panel-control",
+        "x": 1350,
+        "y": 560,
+        "wires": [
+            [
+                "21d21b1b9e430817"
+            ]
+        ]
+    },
+    {
+        "id": "21d21b1b9e430817",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Control Đèn vệ sinh",
+        "func": "msg.topic = 'home/control';\nmsg.payload = JSON.stringify({ device: 1, state: msg.payload ? 1 : 0 });\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1570,
+        "y": 560,
+        "wires": [
+            [
+                "647eb6849ee64f82",
+                "d7dded4953a5b562"
+            ]
+        ]
+    },
+    {
+        "id": "3781fe59622975e6",
+        "type": "ui_switch",
+        "z": "b47002f301bcc395",
+        "name": "Đèn nhà khách",
+        "label": "Đèn nhà khách",
+        "tooltip": "",
+        "group": "ui_group_control_v3",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "#2563eb",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "#94a3b8",
+        "animate": true,
+        "className": "panel-control",
+        "x": 1360,
+        "y": 620,
+        "wires": [
+            [
+                "8ec552ab446db2dd"
+            ]
+        ]
+    },
+    {
+        "id": "8ec552ab446db2dd",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Control Đèn nhà khách",
+        "func": "msg.topic = 'home/control';\nmsg.payload = JSON.stringify({ device: 2, state: msg.payload ? 1 : 0 });\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1580,
+        "y": 620,
+        "wires": [
+            [
+                "647eb6849ee64f82",
+                "d7dded4953a5b562"
+            ]
+        ]
+    },
+    {
+        "id": "462704d9d43a14e9",
+        "type": "ui_switch",
+        "z": "b47002f301bcc395",
+        "name": "Đèn nhà bếp",
+        "label": "Đèn nhà bếp",
+        "tooltip": "",
+        "group": "ui_group_control_v3",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "#2563eb",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "#94a3b8",
+        "animate": true,
+        "className": "panel-control",
+        "x": 1350,
+        "y": 680,
+        "wires": [
+            [
+                "e47c78b7d0afcc7c"
+            ]
+        ]
+    },
+    {
+        "id": "e47c78b7d0afcc7c",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Control Đèn nhà bếp",
+        "func": "msg.topic = 'home/control';\nmsg.payload = JSON.stringify({ device: 3, state: msg.payload ? 1 : 0 });\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1580,
+        "y": 680,
+        "wires": [
+            [
+                "647eb6849ee64f82",
+                "d7dded4953a5b562"
+            ]
+        ]
+    },
+    {
+        "id": "c93ddde530f44564",
+        "type": "ui_switch",
+        "z": "b47002f301bcc395",
+        "name": "Cửa cổng",
+        "label": "Cửa cổng",
+        "tooltip": "",
+        "group": "ui_group_control_v3",
+        "order": 5,
+        "width": 12,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "#2563eb",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "#94a3b8",
+        "animate": true,
+        "className": "panel-control",
+        "x": 1340,
+        "y": 740,
+        "wires": [
+            [
+                "616a7473ffe62af9"
+            ]
+        ]
+    },
+    {
+        "id": "616a7473ffe62af9",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Control Cửa cổng",
+        "func": "msg.topic = 'home/control';\nmsg.payload = JSON.stringify({ device: 4, state: msg.payload ? 1 : 0 });\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1570,
+        "y": 740,
+        "wires": [
+            [
+                "647eb6849ee64f82",
+                "d7dded4953a5b562"
+            ]
+        ]
+    },
+    {
+        "id": "d84125e9f91df971",
+        "type": "ui_template",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_pir_v3",
+        "name": "Khung mô tả PIR",
+        "order": 1,
+        "width": 24,
+        "height": 3,
+        "format": "<div style=\"padding:18px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.72));border:1px solid rgba(226,232,240,.9);box-shadow:0 14px 30px rgba(15,23,42,.05);color:#334155;line-height:1.8;\">\n  <div style=\"font-size:18px;font-weight:900;margin-bottom:8px;color:#0f172a;\">Giám sát PIR & Email</div>\n  <div style=\"font-size:14px;margin-bottom:8px;\">Bảng bên dưới hiển thị trạng thái 4 khu vực PIR theo thời gian thực. Khi có chuyển động, hệ thống vừa hiện cảnh báo trên web vừa gửi email về điện thoại.</div>\n  <div style=\"font-size:13px;color:#64748b;\">Khu vực theo dõi: PIR1, PIR2, PIR3, PIR4.</div>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "panel-pir",
+        "x": 1370,
+        "y": 1020,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "61f4a0a892611e59",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Cảnh báo PIR trên web",
+        "func": "var d = msg.payload || {};\nvar pir = d.pir || [0,0,0,0];\nvar alerts = [];\nif (pir[0] == 1) alerts.push('PIR1 phát hiện chuyển động');\nif (pir[1] == 1) alerts.push('PIR2 phát hiện chuyển động');\nif (pir[2] == 1) alerts.push('PIR3 phát hiện chuyển động');\nif (pir[3] == 1) alerts.push('PIR4 phát hiện chuyển động');\n\nmsg.payload = {\n  alert: alerts.length > 0,\n  text: alerts.length > 0 ? ('⚠️ CẢNH BÁO: ' + alerts.join(' | ')) : '✅ Tất cả khu vực đang an toàn'\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1080,
+        "y": 900,
+        "wires": [
+            [
+                "76f7f1723c173353"
+            ]
+        ]
+    },
+    {
+        "id": "76f7f1723c173353",
+        "type": "ui_template",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_pir_v3",
+        "name": "Banner cảnh báo PIR",
+        "order": 2,
+        "width": 24,
+        "height": 1,
+        "format": "<div class=\"{{msg.payload.alert ? 'pir-alert-bad' : 'pir-alert-good'}}\">\n  {{msg.payload.text}}\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "panel-pir",
+        "x": 1380,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9bd20daf4dc3571c",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "PIR -> ui_table",
+        "func": "var d = msg.payload || {};\nvar pir = d.pir || [0,0,0,0];\nvar now = new Date().toLocaleTimeString('vi-VN');\n\nfunction tt(v) {\n    return v == 1 ? '🚨 Có chuyển động' : '✅ An toàn';\n}\n\nmsg.payload = [\n    { 'Khu vực': 'Phong Tam', 'Trạng thái': tt(pir[0]), 'Cập nhật lúc': now },\n    { 'Khu vực': 'Nha Ve Sinh', 'Trạng thái': tt(pir[1]), 'Cập nhật lúc': now },\n    { 'Khu vực': 'Phong Khach', 'Trạng thái': tt(pir[2]), 'Cập nhật lúc': now },\n    { 'Khu vực': 'Phong Bep', 'Trạng thái': tt(pir[3]), 'Cập nhật lúc': now }\n];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1050,
+        "y": 960,
+        "wires": [
+            [
+                "7681452b9b10e041"
+            ]
+        ]
+    },
+    {
+        "id": "7681452b9b10e041",
+        "type": "ui_table",
+        "z": "b47002f301bcc395",
+        "group": "ui_group_pir_v3",
+        "name": "Bảng PIR",
+        "order": 3,
+        "width": 24,
+        "height": 6,
+        "columns": [],
+        "outputs": 0,
+        "cts": false,
+        "x": 1340,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "22c55fd73a357655",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Tách 4 PIR",
+        "func": "var pir = msg.payload.pir || [0,0,0,0];\nreturn [\n  { payload: pir[0] },\n  { payload: pir[1] },\n  { payload: pir[2] },\n  { payload: pir[3] }\n];",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1040,
+        "y": 1160,
+        "wires": [
+            [
+                "51d6a2f9fd19c331"
+            ],
+            [
+                "965f25af6e67d48f"
+            ],
+            [
+                "d8b004c6dc92e999"
+            ],
+            [
+                "83f9d821b2b4d5c8"
+            ]
+        ]
+    },
+    {
+        "id": "51d6a2f9fd19c331",
+        "type": "rbe",
+        "z": "b47002f301bcc395",
+        "name": "PIR 1 - chặn trùng",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 1360,
+        "y": 1100,
+        "wires": [
+            [
+                "5e4f846493fd0820"
+            ]
+        ]
+    },
+    {
+        "id": "5e4f846493fd0820",
+        "type": "switch",
+        "z": "b47002f301bcc395",
+        "name": "PIR 1 = 1 ?",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1620,
+        "y": 1100,
+        "wires": [
+            [
+                "9d1118255d30eb68"
+            ]
+        ]
+    },
+    {
+        "id": "9d1118255d30eb68",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Soạn mail PIR 1",
+        "func": "let now = new Date().toLocaleString('vi-VN');\nmsg.to = 'viethai2708@gmail.com';\nmsg.topic = 'CANH BAO CHUYEN DONG - Nha Tam';\nmsg.payload = 'Phat hien chuyen dong tai khu vuc nha tam vao luc: ' + now;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1870,
+        "y": 1100,
+        "wires": [
+            [
+                "f7493ff38a33b278",
+                "293a18987c4d2c16"
+            ]
+        ]
+    },
+    {
+        "id": "965f25af6e67d48f",
+        "type": "rbe",
+        "z": "b47002f301bcc395",
+        "name": "PIR 2 - chặn trùng",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 1360,
+        "y": 1160,
+        "wires": [
+            [
+                "968ff2f24d8a5e23"
+            ]
+        ]
+    },
+    {
+        "id": "968ff2f24d8a5e23",
+        "type": "switch",
+        "z": "b47002f301bcc395",
+        "name": "PIR 2 = 1 ?",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1620,
+        "y": 1160,
+        "wires": [
+            [
+                "d0c07eaca75a6ea0"
+            ]
+        ]
+    },
+    {
+        "id": "d0c07eaca75a6ea0",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Soạn mail PIR 2",
+        "func": "let now = new Date().toLocaleString('vi-VN');\nmsg.to = 'viethai2708@gmail.com';\nmsg.topic = 'CANH BAO CHUYEN DONG - Nha Ve Sinh';\nmsg.payload = 'Phat hien chuyen dong tai khu vuc Nha Ve Sinh vao luc: ' + now;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1870,
+        "y": 1160,
+        "wires": [
+            [
+                "f7493ff38a33b278",
+                "293a18987c4d2c16"
+            ]
+        ]
+    },
+    {
+        "id": "d8b004c6dc92e999",
+        "type": "rbe",
+        "z": "b47002f301bcc395",
+        "name": "PIR 3 - chặn trùng",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 1360,
+        "y": 1220,
+        "wires": [
+            [
+                "64d82231319f6944"
+            ]
+        ]
+    },
+    {
+        "id": "64d82231319f6944",
+        "type": "switch",
+        "z": "b47002f301bcc395",
+        "name": "PIR 3 = 1 ?",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1620,
+        "y": 1220,
+        "wires": [
+            [
+                "477e71b61cc7a614"
+            ]
+        ]
+    },
+    {
+        "id": "477e71b61cc7a614",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Soạn mail PIR 3",
+        "func": "let now = new Date().toLocaleString('vi-VN');\nmsg.to = 'viethai2708@gmail.com';\nmsg.topic = 'CANH BAO CHUYEN DONG - Phong Khach';\nmsg.payload = 'Phat hien chuyen dong tai khu vuc Phong Khach vao luc: ' + now;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1870,
+        "y": 1220,
+        "wires": [
+            [
+                "f7493ff38a33b278",
+                "293a18987c4d2c16"
+            ]
+        ]
+    },
+    {
+        "id": "83f9d821b2b4d5c8",
+        "type": "rbe",
+        "z": "b47002f301bcc395",
+        "name": "PIR 4 - chặn trùng",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 1360,
+        "y": 1280,
+        "wires": [
+            [
+                "e9d700d2c17597d5"
+            ]
+        ]
+    },
+    {
+        "id": "e9d700d2c17597d5",
+        "type": "switch",
+        "z": "b47002f301bcc395",
+        "name": "PIR 4 = 1 ?",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1620,
+        "y": 1280,
+        "wires": [
+            [
+                "7ad27dd9d3c61dae"
+            ]
+        ]
+    },
+    {
+        "id": "7ad27dd9d3c61dae",
+        "type": "function",
+        "z": "b47002f301bcc395",
+        "name": "Soạn mail PIR 4",
+        "func": "let now = new Date().toLocaleString('vi-VN');\nmsg.to = 'viethai2708@gmail.com';\nmsg.topic = 'CANH BAO CHUYEN DONG - Phong Bep';\nmsg.payload = 'Phat hien chuyen dong tai khu vuc Phong Bep vao luc: ' + now;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1870,
+        "y": 1280,
+        "wires": [
+            [
+                "f7493ff38a33b278",
+                "293a18987c4d2c16"
+            ]
+        ]
+    },
+    {
+        "id": "f7493ff38a33b278",
+        "type": "e-mail",
+        "z": "b47002f301bcc395",
+        "server": "smtp.gmail.com",
+        "port": "465",
+        "authtype": "BASIC",
+        "saslformat": true,
+        "token": "oauth2Response.access_token",
+        "secure": true,
+        "tls": true,
+        "name": "viethai2708@gmail.com",
+        "dname": "gui mail",
+        "x": 2130,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "647eb6849ee64f82",
+        "type": "mqtt out",
+        "z": "b47002f301bcc395",
+        "name": "MQTT Control Publish",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_vh_v3",
+        "x": 1860,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "577bfd82d33a4307",
+        "type": "debug",
+        "z": "b47002f301bcc395",
+        "name": "Raw telemetry",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "d7dded4953a5b562",
+        "type": "debug",
+        "z": "b47002f301bcc395",
+        "name": "Control payload",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1840,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "293a18987c4d2c16",
+        "type": "debug",
+        "z": "b47002f301bcc395",
+        "name": "Email payload",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2130,
+        "y": 1250,
+        "wires": []
+    },
+    {
+        "id": "fb85fa26c10985cb",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-ui-table": "0.4.5",
+            "node-red-node-email": "5.2.1"
+        }
+    }
+]
